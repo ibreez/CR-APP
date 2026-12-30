@@ -1,0 +1,5 @@
+# Retail storefront
+
+CONFIRMED: one lighting store, three garment shops initially, with dynamic outlet growth and the same outlet detail requirements. Retail is secondary (~20%) but accessible. Initial retail transactional rollout OPEN; prior concept coming soon is optional, not current confirmed launch policy.
+
+PROPOSED: retail directory, category/product listing, imagery, item detail, variants (size/color for garments), specifications for lighting, stock and price, store contact/directions. Do not assume variants or cross-outlet shipping/returns; read verified catalog capabilities. If purchasing unavailable show browsing or coming-soon status as approved, not a broken checkout button. Reuse shared banner/offer components with appropriate business/channel scope, no invented store-specific campaigns. Dynamic type handling and future business types; avoid forcing restaurant modifiers on retail. Acceptance: new retail outlet appears in retail area, updates info, and food remains primary.

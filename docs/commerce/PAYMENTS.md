@@ -1,0 +1,5 @@
+# Payments — proposal, integration blocked
+
+No payment methods or gateway contracts confirmed for this app. Do not assume cash, card, QR, BML, or payment link from unrelated projects. Owner selects supported methods, provider contracts and POS settlement flow.
+
+Use authorized secure provider flow, no secrets in client or raw card storage/logging, server-side verification of order/payment status and amount/currency. Handle pending/failed/cancelled/expired/unknown states as contract defines. Redirect/deep link/callback not by itself proof of payment. Document reservation, order creation/payment order, capture, refund and reconciliation before implementation. Map status safely; isolate staging and do not charge live funds while testing. Use supported idempotency/reconciliation, never blindly retry payment writes. Show receipt/order reference only from authoritative response. Test declined, timeout after charge, duplicate callback, amount mismatch, interrupted browser/app, refund, state reconciliation, unauthorized access.

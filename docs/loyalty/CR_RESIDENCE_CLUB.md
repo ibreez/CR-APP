@@ -1,0 +1,7 @@
+# CR Residence Club
+
+CONFIRMED club name CR Residence Club; coins name CR Coins. Programme settings: Programme active, coin rates, tier qualification window, review and referral rewards. Current three configurable tiers Silver, Gold, Platinum, to be revised later. POS UI tabs Programme, Earning rules, Challenges; counts observed 3 tiers / 0 rules / 0 challenges. No fixed number of tiers or permanent thresholds assumed.
+
+Proposed Club hub: digital card with actual customer name, dynamic tier, live coin balance, earning multiplier, programme status; coin history, tier progress and perks, voucher wallet, reviews/referrals/challenges when verified. If guest, display public programme info only and offer sign-in; if inactive, hide/disable earning/redemption as dictated by POS, preserve accurate history where allowed. Unknown tier state fallback, no invented Bronze/Black, no fake progress. Display next tier/qualifying spend only from verified calculation; qualification time window and no next tier at highest tier. Card styles may map approved known tiers; new tiers get neutral premium style. Do not change color by shifting card away; use subtle in-place fade if approved.
+
+POS authoritative for ledger, balances, tier assignment, recalculation, manual changes, programme configuration; customer app never invokes admin operations. Confirm applicable outlets/order types, visibility and earn/redeem rules. See CR_COINS, MEMBERSHIP_TIERS, EARNING_RULES, CHALLENGES, REFERRALS and ORDER_RATINGS.

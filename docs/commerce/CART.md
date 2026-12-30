@@ -1,0 +1,5 @@
+# Cart — proposed
+
+Cart stores identifiers, quantities, selected modifiers/variants and outlet/fulfillment context; prices and promotions are provisional until authoritative quote. Cross-outlet/mixed cart policy OPEN; until verified, never submit unsupported combination. Proposed single-outlet cart prototype must be explicitly marked mock-only and prompt before clearing another outlet's cart.
+
+Show product lines, subtotal, promo/voucher/coins, taxes/service charge, delivery fees and payable total from confirmed quote, with clear unavailable/changed items and terms. Code entry and voucher selection only if applicable. Any price/quantity/fulfillment/code/reward change invalidates previous quote and requests revalidation; debounce/cancel stale quote responses, discard outdated revisions. Persist non-sensitive basket only if approved; clear customer entitlements on logout. Do not treat client total as authoritative. Test stale quote, simultaneous updates, minimum quantities, offline, invalid options, changed outlet, empty cart, duplicate actions.
