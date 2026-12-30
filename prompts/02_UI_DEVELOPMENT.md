@@ -1,0 +1,5 @@
+# Google AI Studio prompt — 02 UI development
+
+---
+
+Read AGENTS.md, PROJECT_CONTEXT.md, DECISIONS.md, IMPLEMENTATION_STATUS.md and docs/design/*.md, docs/outlets/*.md and relevant marketing/loyalty docs. Inspect existing approved UI and components. Task: [specific screen or flow]. Build one bounded food-first UI feature in approved stack. Premium neutral surfaces, restrained yellow only for key actions/active states, rich real/approved imagery, minimal copy, accessibility and native safe areas. Retail secondary but reachable. Build reusable tokens/components, dynamic outlet/category layouts, POS banner variants, customer-facing offers/Club where relevant. Do not hardcode production values or invent API paths. Use isolated clearly identified fixture data until contracts arrive; support guest, loading, empty, error, offline and unknown states. No unrelated redesign. Present plan/affected files first if scope is broad; implement after approval if needed. Run actual available checks, show preview or explain limitations, update implementation status as mock-only if applicable and list assumptions.
